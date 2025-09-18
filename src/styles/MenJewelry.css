@@ -1,0 +1,201 @@
+.men-jewelry-section {
+  background: #ffffff;
+}
+
+.men-hero {
+  width: 100%;
+  height: auto;
+}
+
+.men-hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.men-content {
+  padding: 100px 0;
+  background: #ffffff;
+}
+
+.men-content .section-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.men-content .section-header h2 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.men-content .section-header p {
+  font-size: 1.2rem;
+  color: #666666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.men-products-layout {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 40px;
+  margin-top: 60px;
+  align-items: start;
+}
+
+.men-left-products,
+.men-right-products {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+}
+
+.men-gif-container {
+  width: 300px;
+  height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.men-gif-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.men-product-card {
+  background: #ffffff;
+  border: none;
+  transition: all 0.4s ease;
+  position: relative;
+}
+
+.men-product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.men-product-image {
+  height: 180px;
+  position: relative;
+  overflow: hidden;
+}
+
+.men-product-image .main-image,
+.men-product-image .hover-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.3s ease;
+}
+
+.men-product-image .hover-image {
+  opacity: 0;
+}
+
+.men-product-card:hover .men-product-image .hover-image {
+  opacity: 1;
+}
+
+.men-product-card:hover .men-product-image .main-image {
+  opacity: 0;
+}
+
+.men-product-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.men-product-card:hover .men-product-overlay {
+  opacity: 1;
+}
+
+.men-product-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.men-action-btn {
+  background: #d4af37;
+  border: none;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #000000;
+}
+
+.men-action-btn:hover {
+  background: #b8860b;
+  transform: scale(1.1);
+}
+
+.men-product-info {
+  padding: 20px 0;
+  text-align: center;
+}
+
+.men-product-info h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #000000;
+}
+
+.men-product-price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #d4af37;
+}
+
+@media (max-width: 1024px) {
+  .men-products-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .men-left-products,
+  .men-right-products {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .men-gif-container {
+    width: 100%;
+    height: 300px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .men-left-products,
+  .men-right-products {
+    grid-template-columns: 1fr;
+  }
+  
+  .men-content .section-header h2 {
+    font-size: 2.5rem;
+  }
+  
+  .men-gif-container {
+    height: 250px;
+  }
+}

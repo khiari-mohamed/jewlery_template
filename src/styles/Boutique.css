@@ -1,0 +1,396 @@
+.boutique-page {
+  min-height: 100vh;
+  background: #ffffff;
+}
+
+.boutique-header {
+  background: linear-gradient(135deg, #000000 0%, #333333 100%);
+  padding: 80px 0 60px;
+  text-align: center;
+  color: white;
+}
+
+.boutique-header h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #d4af37;
+}
+
+.boutique-header p {
+  font-size: 1.2rem;
+  color: #cccccc;
+}
+
+.boutique-content {
+  padding: 60px 0;
+}
+
+.boutique-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 40px;
+  position: relative;
+}
+
+.filter-toggle {
+  display: none;
+  background: #d4af37;
+  color: #000000;
+  border: none;
+  padding: 12px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 20px;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+}
+
+.filter-toggle:hover {
+  background: #b8860b;
+}
+
+.filter-sidebar {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 8px;
+  height: fit-content;
+  position: sticky;
+  top: 20px;
+}
+
+.sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #d4af37;
+}
+
+.sidebar-header h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #000000;
+  margin: 0;
+}
+
+.close-sidebar {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #666666;
+}
+
+.filter-section {
+  margin-bottom: 30px;
+}
+
+.filter-section h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #000000;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filter-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 8px 0;
+  transition: all 0.3s ease;
+}
+
+.filter-option:hover {
+  color: #d4af37;
+}
+
+.filter-option input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #d4af37;
+}
+
+.filter-option span {
+  font-size: 0.95rem;
+  color: #333333;
+}
+
+.sort-select {
+  width: 100%;
+  padding: 10px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.sort-select:focus {
+  outline: none;
+  border-color: #d4af37;
+}
+
+.clear-filters {
+  width: 100%;
+  background: #000000;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.clear-filters:hover {
+  background: #333333;
+}
+
+.products-grid {
+  flex: 1;
+}
+
+.products-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.results-count {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #666666;
+}
+
+.products-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.boutique-product-card {
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+  position: relative;
+}
+
+.boutique-product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.discount-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #d4af37;
+  color: #000000;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  border-radius: 3px;
+  z-index: 2;
+}
+
+.product-image {
+  height: 280px;
+  position: relative;
+  overflow: hidden;
+}
+
+.product-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.boutique-product-card:hover .product-overlay {
+  opacity: 1;
+}
+
+.product-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.action-btn {
+  background: #d4af37;
+  border: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #000000;
+}
+
+.action-btn:hover {
+  background: #b8860b;
+  transform: scale(1.1);
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.boutique-product-card:hover .product-image img {
+  transform: scale(1.05);
+}
+
+.product-info {
+  padding: 25px;
+}
+
+.product-info h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #000000;
+}
+
+.price-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.current-price {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #d4af37;
+}
+
+.original-price {
+  font-size: 1.1rem;
+  color: #888888;
+  text-decoration: line-through;
+}
+
+@media (max-width: 1024px) {
+  .boutique-layout {
+    grid-template-columns: 250px 1fr;
+    gap: 30px;
+  }
+  
+  .products-list {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .boutique-header {
+    padding: 60px 0 40px;
+  }
+  
+  .boutique-header h1 {
+    font-size: 2.5rem;
+  }
+  
+  .boutique-content {
+    padding: 40px 0;
+  }
+  
+  .boutique-layout {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  
+  .filter-toggle {
+    display: flex;
+  }
+  
+  .filter-sidebar {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 280px;
+    height: 100vh;
+    z-index: 1000;
+    transition: left 0.3s ease;
+    overflow-y: auto;
+  }
+  
+  .filter-sidebar.open {
+    left: 0;
+  }
+  
+  .close-sidebar {
+    display: block;
+  }
+  
+  .products-list {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .boutique-header h1 {
+    font-size: 2rem;
+  }
+  
+  .boutique-header p {
+    font-size: 1rem;
+  }
+  
+  .filter-sidebar {
+    width: 100%;
+    left: -100%;
+  }
+  
+  .products-list {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .boutique-product-card {
+    max-width: 350px;
+    margin: 0 auto;
+  }
+  
+  .product-info h3 {
+    font-size: 1.2rem;
+  }
+  
+  .current-price {
+    font-size: 1.3rem;
+  }
+}
